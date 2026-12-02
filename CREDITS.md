@@ -4,7 +4,7 @@
 
 - Repository: https://github.com/kaayzouee/ghidra-65816
 - Commit: `dbe194026a4b810e9224cc9a4092de2798c67866` (2026-10-21, "Merge pull request #15")
-- Ghidra-Rare fork: [aleph-void/ghidra-65816](https://github.com/aleph-void/ghidra-65816/tree/ghidra-rare), branch `ghidra-rare` (first verified at `77b4520`; the change list below names every later commit)
+- Ghidra-Rare fork: [aleph-void/AV-Ghidra-SLEIGH-WDC-65816](https://github.com/aleph-void/AV-Ghidra-SLEIGH-WDC-65816/tree/ghidra-rare), branch `ghidra-rare` (first verified at `77b4520`; the change list below names every later commit)
 - License: MIT (`LICENSE`, copyright 2019 achan1989, 2026 kaayzouee)
 
 ## Original authors

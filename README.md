@@ -2,7 +2,7 @@
 > width and data-bank tracking, the 65802 variant, release builds for the three newest Ghidra
 > releases and test suites; see [GHIDRA-RARE.md](GHIDRA-RARE.md) for what was verified and how,
 > and [CREDITS.md](CREDITS.md) for every change. Prebuilt extension zips are on the
-> [Releases page](https://github.com/aleph-void/ghidra-65816/releases). The original README
+> [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-WDC-65816/releases). The original README
 > follows; text that this fork made wrong is updated in place and marked *(fork)*.
 
 # Ghidra 65816
@@ -24,7 +24,7 @@ traces; [GHIDRA-RARE.md](GHIDRA-RARE.md) has the numbers. It targets Ghidra 12.1
 ## Install
 
 *(fork)* Download the zip for your Ghidra version from the
-[Releases page](https://github.com/aleph-void/ghidra-65816/releases), then in Ghidra use
+[Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-WDC-65816/releases), then in Ghidra use
 **File > Install Extensions**, **+**, pick the zip, and restart. (Copying the repository into
 `Ghidra/Processors/65816` still gives the language, but not the SNES ROM loader and the analyzers,
 which are Java; build them with `gradle buildExtension`, see [GHIDRA-RARE.md](GHIDRA-RARE.md).)
